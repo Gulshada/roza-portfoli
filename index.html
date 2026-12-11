@@ -3,31 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Roza — Portfolio</title>
+    <title>Roza — 2-vazifa (Jadvallar va Formalar)</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background: #eef2f7;
-            padding: 50px;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
-
+        body {
+            background-color: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #2563eb, #0d9488);
+            color: white;
+            padding: 45px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
+        header p {
+            opacity: 0.9;
+            font-size: 1.05rem;
+        }
+        .container {
+            max-width: 920px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
         .card {
             background: white;
-            padding: 30px;
-            border-radius: 15px;
-            max-width: 500px;
-            margin: auto;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #0f172a;
+            margin-bottom: 18px;
+            border-left: 5px solid #2563eb;
+            padding-left: 12px;
+            font-size: 1.5rem;
+        }
+        /* Jadval stillari */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 12px 15px;
+            text-align: left;
+        }
+        th {
+            background-color: #2563eb;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        tr:hover {
+            background-color: #e0f2fe;
+        }
+        /* Ro'yxat stillari */
+        ul.topics {
+            list-style-type: square;
+            padding-left: 25px;
+        }
+        ul.topics li {
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        /* Forma stillari */
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #1d4ed8;
+        }
+        .result-msg {
+            margin-top: 15px;
+            padding: 12px;
+            border-radius: 8px;
+            background-color: #dcfce7;
+            color: #166534;
+            font-weight: 600;
+            display: none;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0f172a;
+            color: #94a3b8;
+            margin-top: 40px;
         }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>Roza</h1>
-        <h2>Dasturchi / IT talabasi</h2>
-        <p>Men Cloud Computing va dasturlashni o'rganyapman.</p>
-        <p>GitHub portfolio sahifam.</p>
+
+    <header>
+        <h1>Roza — 2-amaliy vazifa</h1>
+        <p>Web-dasturlash fanidan HTML jadvallar, ro‘yxatlar va interaktiv veb-forma</p>
+    </header>
+
+    <div class="container">
+
+        <!-- 1-bo'lim: Ro'yxatlar -->
+        <div class="card">
+            <h2>1. O‘zlashtirilgan mavzular ro‘yxati</h2>
+            <ul class="topics">
+                <li>HTML5 hujjat tuzilmasi va semantik teglar</li>
+                <li>CSS3 selektorlari, ranglar va Flexbox/Grid joylashuvi</li>
+                <li>Murakkab HTML jadvallar (table, thead, tbody, tr, td) yaratish</li>
+                <li>Foydalanuvchi ma'lumotlarini yig‘uvchi veb-formalar (form, input, select)</li>
+                <li>JavaScript (DOM) orqali forma ma'lumotlarini tekshirish</li>
+            </ul>
+        </div>
+
+        <!-- 2-bo'lim: Jadval -->
+        <div class="card">
+            <h2>2. Haftalik dars jadvali (Jadval namunasi)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kun</th>
+                        <th>Fan nomi</th>
+                        <th>Vaqti</th>
+                        <th>Xona</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dushanba</td>
+                        <td>Web-dasturlash</td>
+                        <td>09:00 – 10:20</td>
+                        <td>304-xona</td>
+                    </tr>
+                    <tr>
+                        <td>Seshanba</td>
+                        <td>Ma'lumotlar bazasi</td>
+                        <td>10:30 – 11:50</td>
+                        <td>210-xona</td>
+                    </tr>
+                    <tr>
+                        <td>Chorshanba</td>
+                        <td>Bulutli texnologiyalar</td>
+                        <td>13:00 – 14:20</td>
+                        <td>405-xona</td>
+                    </tr>
+                    <tr>
+                        <td>Payshanba</td>
+                        <td>Kiberxavfsizlik asoslari</td>
+                        <td>09:00 – 10:20</td>
+                        <td>112-xona</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 3-bo'lim: Interaktiv Forma -->
+        <div class="card">
+            <h2>3. Kursga ro‘yxatdan o‘tish formasi</h2>
+            <form id="regForm">
+                <div class="form-group">
+                    <label for="fullname">Ism va familiyangiz:</label>
+                    <input type="text" id="fullname" placeholder="Masalan: Roza Karimova" required>
+                </div>
+                <div class="form-group">
+                    <label for="course">Yo‘nalishni tanlang:</label>
+                    <select id="course">
+                        <option value="Frontend dasturlash">Frontend dasturlash (HTML/CSS/JS)</option>
+                        <option value="Backend dasturlash">Backend dasturlash</option>
+                        <option value="UI/UX Dizayn">UI/UX Dizayn</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Qo‘shimcha izoh:</label>
+                    <textarea id="notes" rows="3" placeholder="Savol yoki taklifingizni yozing..."></textarea>
+                </div>
+                <button type="submit">Ma'lumotlarni yuborish</button>
+            </form>
+            <div id="resultMessage" class="result-msg"></div>
+        </div>
+
     </div>
+
+    <footer>
+        <p>&copy; 2026 Roza — 2-amaliy ish. Web-dasturlash.</p>
+    </footer>
+
+    <script>
+        document.getElementById('regForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const name = document.getElementById('fullname').value;
+            const course = document.getElementById('course').value;
+            const msgBox = document.getElementById('resultMessage');
+            
+            msgBox.style.display = 'block';
+            msgBox.textContent = `Rahmat, ${name}! Siz "${course}" yo‘nalishi bo‘yicha muvaffaqiyatli ro‘yxatdan o‘tdingiz.`;
+            this.reset();
+        });
+    </script>
+
 </body>
 </html>
